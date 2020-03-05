@@ -24,7 +24,7 @@ En tant que patient je dois pouvoir :<br>
       -Accéder à la liste des médecins disponibles sur le site afin d'entrer en contact avec un médecin (chat, appel vidéo ou audio) pour une consultation.<br>
 2-<u>Utilisateur : <b>Médecin</b><br></u>
 En tant que médecin je dois pouvoir accéder à la liste de patients en contact avec moi afin de :<br>
-   -Consulter les patients qui sont en contact avec moi.<br>
+   -Consulter ceux-ci.<br>
    -Produire des ordonnances aux patients.<br>
    -Faire des recommandations vers d’autres médecins si besoin.<br><br>
 
