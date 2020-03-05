@@ -7,11 +7,11 @@ Membres du groupe :<br>
 -<b>Joachim Sanglier</b><br>
 -<b>Patrick Tchoupe</b><br>
 
-Description du projet<br> 
-Présentation du client<br>
+<u>Description du projet</u><br> 
+<u>Présentation du client</u><br>
 Médecin généraliste résidant à Londres.<br>
 
-Objectifs de l’application web
+<u>Objectifs de l’application web</u>
 L’objectif principal est de proposer des consultations médicales de premier degré à des patients et être en mesure de proposer une expérience de qualité aux utilisateurs.
 
 La cible adressée par le site
@@ -19,10 +19,10 @@ La cible adressée par le site
 	-Personnes en incapacité de déplacement.
 Le site a dans un premier temps deux cibles principales mais cela peut s’étendre à toutes personnes ayant besoin d’une consultation médicale.
  Fonctionnalités du site
-1-Utilisateur : <b>Patient</b><br>
+1-<u>Utilisateur : <b>Patient</b><br></u>
 En tant que patient je dois pouvoir :<br>
       -Accéder à la liste des médecins disponibles sur le site afin d'entrer en contact avec un médecin (chat, appel vidéo ou audio) pour une consultation.<br>
-2-Utilisateur : <b>Médecin</b><br>
+2-<u>Utilisateur : <b>Médecin</b><br></u>
 En tant que médecin je dois pouvoir accéder à la liste de patients en contact avec moi afin de :<br>
    -Consulter les patients qui sont en contact avec moi.<br>
    -Produire des ordonnances aux patients.<br>
@@ -30,7 +30,7 @@ En tant que médecin je dois pouvoir accéder à la liste de patients en contact
 
 Un utilisateur quelconque sera dans l’obligation de créer un compte afin d’accéder aux fonctionnalités qui lui sont propres.<br>
 
-Contraintes du projet<br>
+<u>Contraintes du projet<br></u>
 
 *Contrainte en terme de délai : A partir de la livraison du cahier de charges, nous disposons de 60 jours pour déployer l’application. Ce délai est plutôt limite compte tenu du fait que nous avons d’autres projets en cours.
 *Contrainte technique :<br>
@@ -38,7 +38,7 @@ Contraintes du projet<br>
    - Le site doit être compatible avec l'ensemble des navigateurs standards : Google Chrome,
 Android, Mozilla Firefox, Internet Explorer, Safari & Opera.
 
-Planning<br>
+<u>Planning<br></u>
 Le projet sera ensuite découpé en 3 phases :<br>
 
 1. Phase de prototypage (14 jours environ) : Construction des maquettes, validation des choix d'architectures et de technologies.<br>
