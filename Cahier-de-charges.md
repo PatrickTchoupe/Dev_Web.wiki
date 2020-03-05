@@ -3,13 +3,13 @@ Welcome to the Dev_Web Groupe 23 wiki!
 Projet : SITE DE CONSULTATION MEDICALE.
 
 Membres du groupe :
--Tresor Tekadam
--Joachim Sanglier
--Patrick Tchoupe
+-Tresor Tekadam<br>
+-Joachim Sanglier<br>
+-Patrick Tchoupe<br>
 
-Description du projet 
-Présentation du client
-Médecin généraliste résidant à Londres.
+Description du projet<br> 
+Présentation du client<br>
+Médecin généraliste résidant à Londres.<br>
 
 Objectifs de l’application web
 L’objectif principal est de proposer des consultations médicales de premier degré à des patients et être en mesure de proposer une expérience de qualité aux utilisateurs.
