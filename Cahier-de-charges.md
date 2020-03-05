@@ -2,9 +2,9 @@ Welcome to the Dev_Web Groupe 23 wiki!
 
 Projet : SITE DE CONSULTATION MEDICALE.
 
-Membres du groupe :
+Membres du groupe :<br>
 -<b>Tresor Tekadam</b><br>
--<b>Joachim Sanglier/b><br>
+-<b>Joachim Sanglier</b><br>
 -<b>Patrick Tchoupe</b><br>
 
 Description du projet<br> 
