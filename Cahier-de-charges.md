@@ -7,11 +7,11 @@ Membres du groupe :<br>
 -<b>Joachim Sanglier</b><br>
 -<b>Patrick Tchoupe</b><br>
 
-<u>Description du projet</u><br> 
+<u>Description du projet</u><br><br>
 <u>Présentation du client</u><br>
 Médecin généraliste résidant à Londres.<br>
 
-<u>Objectifs de l’application web</u>
+<u>Objectifs de l’application web</u><br><br>
 L’objectif principal est de proposer des consultations médicales de premier degré à des patients et être en mesure de proposer une expérience de qualité aux utilisateurs.
 
 La cible adressée par le site
@@ -26,7 +26,7 @@ En tant que patient je dois pouvoir :<br>
 En tant que médecin je dois pouvoir accéder à la liste de patients en contact avec moi afin de :<br>
    -Consulter les patients qui sont en contact avec moi.<br>
    -Produire des ordonnances aux patients.<br>
-   -Faire des recommandations vers d’autres médecins si besoin.<br>
+   -Faire des recommandations vers d’autres médecins si besoin.<br><br>
 
 Un utilisateur quelconque sera dans l’obligation de créer un compte afin d’accéder aux fonctionnalités qui lui sont propres.<br>
 
