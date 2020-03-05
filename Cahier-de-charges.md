@@ -32,8 +32,8 @@ Un utilisateur quelconque sera dans l’obligation de créer un compte afin d’
 
 <u>Contraintes du projet<br></u>
 
-*Contrainte en terme de délai : A partir de la livraison du cahier de charges, nous disposons de 60 jours pour déployer l’application. Ce délai est plutôt limite compte tenu du fait que nous avons d’autres projets en cours.<br>
-*Contrainte technique :<br>
+<b>*Contrainte en terme de délai</b> :<br> A partir de la livraison du cahier de charges, nous disposons de 60 jours pour déployer l’application. Ce délai est plutôt limite compte tenu du fait que nous avons d’autres projets en cours.<br>
+<b>*Contrainte technique</b> :<br>
    - Technologies à utiliser : Nous réfléchissons encore sur les choix technologiques pour mener à bien ce projet.
    - Le site doit être compatible avec l'ensemble des navigateurs standards : Google Chrome,
 Android, Mozilla Firefox, Internet Explorer, Safari & Opera.
