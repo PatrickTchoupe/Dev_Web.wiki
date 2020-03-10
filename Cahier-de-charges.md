@@ -18,11 +18,11 @@ La cible adressée par le site
 	-Personnes se trouvant dans des zones blanches médicales
 	-Personnes en incapacité de déplacement.
 Le site a dans un premier temps deux cibles principales mais cela peut s’étendre à toutes personnes ayant besoin d’une consultation médicale.
- Fonctionnalités du site
-1-<u>Utilisateur : <b>Patient</b><br></u>
+ Fonctionnalités du site<br>
+1-<u>Utilisateur : <b>Patient</b><br></u>(A retravailler)
 En tant que patient je dois pouvoir :<br>
       -Accéder à la liste des médecins disponibles sur le site afin d'entrer en contact avec un médecin (chat, appel vidéo ou audio) pour une consultation.<br>
-2-<u>Utilisateur : <b>Médecin</b><br></u>
+2-<u>Utilisateur : <b>Médecin</b><br></u>(A retravailler )
 En tant que médecin je dois pouvoir accéder à la liste de patients en contact avec moi afin de :<br>
    -Consulter ceux-ci.<br>
    -Produire des ordonnances aux patients.<br>
