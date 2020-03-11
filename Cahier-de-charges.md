@@ -27,7 +27,9 @@ En tant que patient je dois pouvoir :<br>
       -...<br> 
 2-<u>Utilisateur : <b>Médecin</b><br></u>(A retravailler )
 En tant que médecin je dois pouvoir accéder à la liste de patients en contact avec moi afin de :<br>
-   -Consulter ceux-ci via leur profil.<br>
+   - Acceder a dossier personel de chaque patient pour mieux les suivre
+   - Discuter avec ceux-ci
+   - Acceder a l'historique de nos conversations 
    -Produire des ordonnances aux patients.<br>
    -Faire des recommandations vers d’autres médecins si besoin.<br>
    -<br>
