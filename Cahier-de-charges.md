@@ -14,8 +14,8 @@ Médecin généraliste résidant à Londres.<br>
 <u>Objectifs de l’application web</u><br><br>
 L’objectif principal est de proposer des consultations médicales de premier degré à des patients et être en mesure de proposer une expérience de qualité aux utilisateurs.
 
-La cible adressée par le site
-	-Personnes se trouvant dans des zones blanches médicales
+La cible adressée par le site<br>
+	-Personnes se trouvant dans des zones blanches médicales<br>
 	-Personnes en incapacité de déplacement.
 Le site a dans un premier temps deux cibles principales mais cela peut s’étendre à toutes personnes ayant besoin d’une consultation médicale.
  Fonctionnalités du site<br>
