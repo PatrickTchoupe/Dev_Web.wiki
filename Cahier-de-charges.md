@@ -17,8 +17,8 @@ L’objectif principal est de proposer des consultations médicales de premier d
 La cible adressée par le site<br>
 	-Personnes se trouvant dans des zones blanches médicales<br>
 	-Personnes en incapacité de déplacement.
-Le site a dans un premier temps deux cibles principales mais cela peut s’étendre à toutes personnes ayant besoin d’une consultation médicale.<br>
- Fonctionnalités du site<br>
+Le site a dans un premier temps deux cibles principales mais cela peut s’étendre à toutes personnes ayant besoin d’une consultation médicale.<br><br>
+ Fonctionnalités du site<br><br>
 1-<u>Utilisateur : <b>Patient</b><br></u>(A retravailler)
 En tant que patient je dois pouvoir :<br>
       -Accéder à la liste des médecins disponibles sur le site afin d'entrer en contact avec un médecin (chat, appel vidéo ou audio) pour une consultation.<br>
