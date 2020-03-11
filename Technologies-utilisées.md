@@ -2,7 +2,7 @@ Chaque membre du groupe a assisté à différents Workshop afin de décider quel
 <u>Workshop assistés</u>:<br>
 <ol>
 <li><b>Joachim Sanglier</b> : </li><br>
-<li><b>Tresor Tekadam</b> : </li><br>
+<li><b>Tresor Tekadam</b> :msql,react Js,flask </li><br>
 <li><b>Patrick Tchoupe</b> :Php,Node JS, </li><br>
 </ol><br>
 
