@@ -22,11 +22,15 @@ Le site a dans un premier temps deux cibles principales mais cela peut s’éten
 1-<u>Utilisateur : <b>Patient</b><br></u>(A retravailler)
 En tant que patient je dois pouvoir :<br>
       -Accéder à la liste des médecins disponibles sur le site afin d'entrer en contact avec un médecin (chat, appel vidéo ou audio) pour une consultation.<br>
+      -Pouvoir consulter mon profil et voir mes informations personnelles(ainsi que de les modifier pour certaines)<br>
+      -Pouvoir choisir mon médecin de référence et voir quand il est disponible <br>
+      -...<br> 
 2-<u>Utilisateur : <b>Médecin</b><br></u>(A retravailler )
 En tant que médecin je dois pouvoir accéder à la liste de patients en contact avec moi afin de :<br>
-   -Consulter ceux-ci.<br>
+   -Consulter ceux-ci via leur profil.<br>
    -Produire des ordonnances aux patients.<br>
-   -Faire des recommandations vers d’autres médecins si besoin.<br><br>
+   -Faire des recommandations vers d’autres médecins si besoin.<br>
+   -<br>
 
 Un utilisateur quelconque sera dans l’obligation de créer un compte afin d’accéder aux fonctionnalités qui lui sont propres.<br>
 
