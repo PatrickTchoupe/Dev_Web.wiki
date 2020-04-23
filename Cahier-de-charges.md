@@ -21,11 +21,33 @@ Le site a dans un premier temps deux cibles principales mais cela peut s’éten
  Fonctionnalités du site<br><br>
 1-<u>Utilisateur : <b>Patient</b><br></u>(A retravailler)
 En tant que patient je dois pouvoir :<br>
-      -Accéder à la liste des médecins disponibles sur le site et etablir un premier contact avec un d'entre eux (par chat uniquement).<br>
+      -Avoir un onglet qui possède tous les médecins disponible sur le site web.
+         *sur cette onglet il devrais avoir l'image de tout les médecins ce trouvant dans notre base de donnée(ces images 
+         serons récupéré depuis la base de donne)
+         *En cliquant sur une image, on dois pouvoir accéder au champ d'option consulter profil et un champ ajouter en 
+          tant que médecin
+          *En Cliquant sur le champ consulter profil, on dois pouvoir accéder a un formulaire qui possède les informations 
+           de ce médecin
+          *En cliquant sur le champ contacter, on dois pouvoir envoyer une demande au médecin pour qu'il puisse nous 
+            suivre
+          *si le médecin accepte la requête, alors ce médecin est ajouté dans l'onglet mon médecin et deviendra alors le 
+           médecin de ce patient 
+          *un patient ne peut discuter que avec son médecin 
       -Pouvoir consulter mon profil et voir mes informations personnelles(ainsi que de les modifier si besoin)<br>
+         *dans un autre onglet mes Données personnelle , chaque patient pourra accéder a un formulaire relatant toute ces 
+          informations personnel il pourra donc modifier ceux ci quand bon lui semble
+         *les modifications effectue ici sont directement applique a la base de donne ainsi tout personne ayant 
+          l'autorisation d’accéder a ces données(mon médecin par exemple) pourrons voir les changements effectué
+
       -Pouvoir choisir mon médecin de référence et voir quand il est disponible <br>
-      -acceder a un salon de discussion pour pourvoir communiquer avec mon medecin
-      -acceder au profil de mon medecin quand bon me semble
+        *Le patient pourra voir si son médecin traitant est connecte ou pas 
+      -accéder a un salon de discussion pour pourvoir communiquer avec mon médecin
+         *La communication se fera principalement par message écris
+         *d'autre mode de communication tel que par vidéo ou audio pourrons être effectuer via Skype donc ce salon devra 
+          posséder une option pour rediriger les utilisateur vers Skype
+      -accéder au profil de mon médecin quand bon me semble
+          *Via un onglet mon médecin le patient dois pouvoir consulter le profil de ce son médecin
+           *Tout changement effectué dans le profil de son médecin dois être visible ici
       -...<br> 
 2-<u>Utilisateur : <b>Médecin</b><br></u>(A retravailler )
 
