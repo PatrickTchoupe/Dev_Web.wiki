@@ -27,14 +27,12 @@ En tant que patient je dois pouvoir :<br><br>
           tant que médecin afin de pouvoir modifier mon choix et avoir plus d'information sur mon médecin</li><br>
           <li>je souhaite avoir champ contacter afin de pouvoir envoyer une demande au médecin pour qu'il puisse me 
             suivre, si le médecin accepte la requête, alors ce médecin est ajouté dans l'onglet mon médecin et deviendra alors mon médecin </li><br> 
-          <li>un patient ne peut discuter qu'avec son médecin </li><br></ul>
+          <li>je souhaite ne pouvoir discuter qu'avec mon médecin </li><br></ul>
       Pouvoir consulter mon profil et voir mes informations personnelles(ainsi que de les modifier si besoin)<br><br>
-        <ul> <li>dans un autre onglet mes Données personnelle , chaque patient pourra accéder a un formulaire relatant toute ces 
-          informations personnel il pourra donc modifier ceux ci quand bon lui semble</li><br>
-         <li>les modifications effectue ici sont directement applique a la base de donne ainsi tout personne ayant 
-          l'autorisation d’accéder a ces données(mon médecin par exemple) pourrons voir les changements effectué</li><br></ul>
+        <ul><li>je souhaite pouvoir accéder à mes informations personnelles et pouvoir les changer quand bon me semble via n formulaire,les modifications effectuées ici seront directement appliquées à la base de données ainsi toute personne ayant 
+          l'autorisation d’accéder à ces données(mon médecin par exemple) pourrons voir les changements effectués</li><br></ul>
       Pouvoir choisir mon médecin de référence et voir quand il est disponible <br><br>
-      <ul><li>Le patient pourra voir si son médecin traitant est connecte ou pas</li></ul> <br><br>
+      <ul><li>Je souhaite pouvoir voir si mon médecin traitant est connecté ou pas</li></ul> <br><br>
       -accéder a un salon de discussion pour pourvoir communiquer avec mon médecin<br>
          <ul><li>La communication se fera principalement par message écris</li><br>
          <li>d'autre mode de communication tel que par vidéo ou audio pourrons être effectuer via Skype donc ce salon devra 
