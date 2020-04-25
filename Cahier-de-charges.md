@@ -22,17 +22,12 @@ Le site a dans un premier temps deux cibles principales mais cela peut s’éten
 1-<u>Utilisateur : <b>Patient</b><br></u>
 En tant que patient je dois pouvoir :<br><br>
       Avoir un onglet qui possède tous les médecins disponibles sur le site web afin de pouvoir choisir celui qui me convient le mieux<br><br>
-         <ul><li>sur cette onglet il devrais avoir l'image de tout les médecins se trouvant dans notre base de données(ces images 
-         serons récupérées depuis la base de données)</li><br>
+         <ul><li>sur cette onglet il devrais avoir l'image de tout les médecins se trouvant dans notre base de données(ces images seront récupérées depuis la base de données)</li><br>
          <li>je souhaite également pouvoir accéder au champ d'option consulter profil et un champ ajouter en 
           tant que médecin afin de pouvoir modifier mon choix et avoir plus d'information sur mon médecin</li><br>
-          <li>En Cliquant sur le champ consulter profil, on dois pouvoir accéder a un formulaire qui possède les informations 
-           de ce médecin</li><br>
-          <li>En cliquant sur le champ contacter, on dois pouvoir envoyer une demande au médecin pour qu'il puisse nous 
-            suivre</li><br>
-          <li>si le médecin accepte la requête, alors ce médecin est ajouté dans l'onglet mon médecin et deviendra alors le 
-           médecin de ce patient</li><br> 
-          <li>un patient ne peut discuter que avec son médecin </li><br></ul>
+          <li>je souhaite avoir champ contacter afin de pouvoir envoyer une demande au médecin pour qu'il puisse me 
+            suivre, si le médecin accepte la requête, alors ce médecin est ajouté dans l'onglet mon médecin et deviendra alors mon médecin </li><br> 
+          <li>un patient ne peut discuter qu'avec son médecin </li><br></ul>
       Pouvoir consulter mon profil et voir mes informations personnelles(ainsi que de les modifier si besoin)<br><br>
         <ul> <li>dans un autre onglet mes Données personnelle , chaque patient pourra accéder a un formulaire relatant toute ces 
           informations personnel il pourra donc modifier ceux ci quand bon lui semble</li><br>
