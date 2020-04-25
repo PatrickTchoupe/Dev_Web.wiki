@@ -21,11 +21,11 @@ Le site a dans un premier temps deux cibles principales mais cela peut s’éten
  Fonctionnalités du site<br><br>
 1-<u>Utilisateur : <b>Patient</b><br></u>
 En tant que patient je dois pouvoir :<br><br>
-      Avoir un onglet qui possède tous les médecins disponible sur le site web<br><br>
-         <ul><li>sur cette onglet il devrais avoir l'image de tout les médecins ce trouvant dans notre base de donnée(ces images 
-         serons récupéré depuis la base de donne)</li><br>
-         <li>En cliquant sur une image, on dois pouvoir accéder au champ d'option consulter profil et un champ ajouter en 
-          tant que médecin</li><br>
+      Avoir un onglet qui possède tous les médecins disponibles sur le site web afin de pouvoir choisir celui qui me convient le mieux<br><br>
+         <ul><li>sur cette onglet il devrais avoir l'image de tout les médecins se trouvant dans notre base de données(ces images 
+         serons récupérées depuis la base de données)</li><br>
+         <li>je souhaite également pouvoir accéder au champ d'option consulter profil et un champ ajouter en 
+          tant que médecin afin de pouvoir modifier mon choix et avoir plus d'information sur mon médecin</li><br>
           <li>En Cliquant sur le champ consulter profil, on dois pouvoir accéder a un formulaire qui possède les informations 
            de ce médecin</li><br>
           <li>En cliquant sur le champ contacter, on dois pouvoir envoyer une demande au médecin pour qu'il puisse nous 
