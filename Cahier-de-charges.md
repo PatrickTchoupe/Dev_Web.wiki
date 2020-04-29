@@ -1,5 +1,3 @@
-Welcome to the Dev_Web Groupe 23 wiki!
-
 Projet : SITE DE CONSULTATION MEDICALE.
 
 Membres du groupe :<br>
@@ -61,4 +59,3 @@ Le projet sera ensuite découpé en 3 phases :<br>
 1. Phase de prototypage (14 jours environ) : Construction des maquettes, validation des choix d'architectures et de technologies.<br>
 2. Phase de développement du pilote (1 mois environ) : Développement de l'ensemble des fonctionnalités, intégration des maquettes.<br>
 3. Phase de déploiement (16 jours environ) : Hébergement du site et mise en production.<br>
-
