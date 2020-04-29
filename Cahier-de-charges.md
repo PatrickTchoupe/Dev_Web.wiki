@@ -21,25 +21,12 @@ Le site a dans un premier temps deux cibles principales mais cela peut s’éten
  Fonctionnalités du site<br><br>
 1-<u>Utilisateur : <b>Patient</b><br></u>
 En tant que patient je dois pouvoir :<br><br>
-      Avoir un onglet qui possède tous les médecins disponibles sur le site web afin de pouvoir choisir celui qui me convient le mieux<br><br>
-         <ul><li>sur cette onglet il devrais avoir l'image de tout les médecins se trouvant dans notre base de données(ces images seront récupérées depuis la base de données)</li><br>
-         <li>je souhaite également pouvoir accéder au champ d'option consulter profil et un champ ajouter en 
-          tant que médecin afin de pouvoir modifier mon choix et avoir plus d'information sur mon médecin</li><br>
-          <li>je souhaite avoir champ contacter afin de pouvoir envoyer une demande au médecin pour qu'il puisse me 
-            suivre, si le médecin accepte la requête, alors ce médecin est ajouté dans l'onglet mon médecin et deviendra alors mon médecin </li><br> 
-          <li>je souhaite ne pouvoir discuter qu'avec mon médecin </li><br></ul>
-      Pouvoir consulter mon profil et voir mes informations personnelles(ainsi que de les modifier si besoin)<br><br>
-        <ul><li>je souhaite pouvoir accéder à mes informations personnelles et pouvoir les changer quand bon me semble via n formulaire,les modifications effectuées ici seront directement appliquées à la base de données ainsi toute personne ayant 
-          l'autorisation d’accéder à ces données(mon médecin par exemple) pourrons voir les changements effectués</li><br></ul>
-      Pouvoir choisir mon médecin de référence et voir quand il est disponible <br><br>
-      <ul><li>Je souhaite pouvoir voir si mon médecin traitant est connecté ou pas</li></ul> <br><br>
-      -accéder a un salon de discussion pour pourvoir communiquer avec mon médecin<br>
-         <ul><li>La communication se fera principalement par message écris</li><br>
-         <li>d'autre mode de communication tel que par vidéo ou audio pourrons être effectuer via Skype donc ce salon devra 
-          posséder une option pour rediriger les utilisateur vers Skype</li></ul><br><br>
-      -accéder au profil de mon médecin quand bon me semble<br><br>
-          <ul><li>Via un onglet mon médecin le patient dois pouvoir consulter le profil de ce son médecin</li><br>
-           <li>Tout changement effectué dans le profil de son médecin dois être visible ici</li></ul><br>
+<ul>
+      <li>Avoir accès à la liste de médecins disponibles sur le site web afin de pouvoir choisir celui qui me convient le 
+  mieux(Un patient n'a qu'un seul médecin)</li>
+      <li>Entrer en discussion avec mon médecin courant (Discussion écrite exclusivement)</li>
+      <li>Avoir accès à mes informations personelles et les mettre à jour si possible</li>
+</ul>    
       
 2-<u>Utilisateur : <b>Médecin</b><br></u>
 
