@@ -22,17 +22,21 @@ Le site a dans un premier temps deux cibles principales mais cela peut s’éten
 1-<u>Utilisateur : <b>Patient</b><br></u>
 En tant que patient je dois pouvoir :<br><br>
 <ul>
+      <li>Créer un compte afin d'avoir accès aux différentes fonctionnalités du site</li>
+      <li>Me connecter à mon compte à l'aide de mes identifiants</li>
       <li>Avoir accès à la liste de médecins disponibles sur le site web afin de pouvoir choisir celui qui me convient le 
   mieux(Un patient n'a qu'un seul médecin)</li>
       <li>Entrer en discussion avec mon médecin courant (Discussion écrite exclusivement) afin de lui faire part de mon 
  état de santé</li>
-      <li>Avoir accès à mes informations personelles afin de les mettre à jour si besoin</li>
+      <li>Avoir accès à mes informations personnelles afin de les mettre à jour si besoin</li>
 </ul>    
       
 2-<u>Utilisateur : <b>Médecin</b><br></u>
 
 En tant que médecin je dois pouvoir :<br><br>
  <ul>
+     <li>Créer un compte afin d'avoir accès aux différentes fonctionnalités du site</li>
+     <li>Me connecter à mon compte à l'aide de mes identifiants</li>
      <li>Avoir accès à mes données personnelles afin de les mettre à jour si besoin</li>
      <li>Avoir accès à la liste des patients souhaitant entrer en contact avec moi afin d'initier la discussion</li>
      <li>Avoir un historique de mon fil de discussion avec mes patients afin de savoir de quoi nous avons discuté</li>
