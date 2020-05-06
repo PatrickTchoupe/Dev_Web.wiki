@@ -39,10 +39,16 @@ En tant que patient je dois pouvoir :<br><br>
 
 En tant que médecin je dois pouvoir :<br><br>
  <ul>
-     <li>Créer un compte afin d'avoir accès aux différentes fonctionnalités du site</li>
+      <li>Créer un compte afin d'avoir accès aux différentes fonctionnalités du site</li>
+<u><i>Description</i> :</u> <p>...</p><br>
+       <u><i>Critère de validation</i> :</u>
+      <p>...</p><br>
+      <li>Avoir accès à la liste des patients souhaitant entrer en contact avec moi afin d'initier la discussion</li>
+<u><i>Description</i> :</u> <p>...</p><br>
+       <u><i>Critère de validation</i> :</u>
+      <p>...</p><br>
      <li>Me connecter à mon compte à l'aide de mes identifiants</li>
      <li>Avoir accès à mes données personnelles afin de les mettre à jour si besoin</li>
-     <li>Avoir accès à la liste des patients souhaitant entrer en contact avec moi afin d'initier la discussion</li>
      <li>Avoir un historique de mon fil de discussion avec mes patients afin de savoir de quoi nous avons discuté</li>
      <li>Avoir accès aux données pertinentes d'un patient afin de savoir quel traitement lui conseiller et éventuellement,faire des recommandations auprès d'autres médecins</li>
      <li>Avoir un agenda personnel afin de planifier des rendez-vous avec mes patients</li>
