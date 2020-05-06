@@ -8,7 +8,12 @@ TODO:
 * Mise en place(implémentation) des contre-mesures
 
 1. ##  **Sécurité de l’infrastructure**<br/>
-
+    * Communication en HTTPS
+    * Sécurisation du serveur : 
+      <ul>
+         <li>Services nécessaires</li>
+         <li>NGINX</li>
+       </ul>
 
 
 2. ##  **Sécurité de l’application**<br/>
