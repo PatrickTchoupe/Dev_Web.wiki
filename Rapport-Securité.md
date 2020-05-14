@@ -12,7 +12,7 @@ TODO:
          Utilisation d'un certificat SSL (Let's encrypt) sur notre VPS lors de l'hébergement
     * Sécurisation du serveur : 
       <ul>
-         <li>Services nécessaires</li>
+         <li>Services nécessaires uniquement</li>
          <li>NGINX</li>
        </ul>
 
