@@ -6,7 +6,7 @@ Chaque membre du groupe a assisté à différents Workshop afin de décider quel
 
 *  _**Joachim Sanglier**_ :Flask, Node JS
 * _**Tresor Tekadam**_ : MySQL,React Js,Flask
-* _**Patrick TChoupe**_ : Php,Node JS
+* _**Patrick Tchoupe**_ : Php,Node JS
 
 
 A la fin de ceux ci,les choix technologiques se sont portés vers :
