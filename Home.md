@@ -1,6 +1,6 @@
 # Welcome to the Dev_Web Groupe 23 WIKI
 
-## 1. [Cahier de charges](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Cahier-de-charges "Cahier de charges")
-## 2. [Différents liens](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Diff%C3%A9rents-liens "Liens")
-## 3. [Rapport sécurité](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Rapport-Securit%C3%A9 "Rapport sécurité")
-## 4. [Technologies utilisées](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Technologies-utilis%C3%A9es "Technologies utilisées")
+## 1. [Cahier de charges](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Cahier-de-charges "Cahier de charges") [R1,R2]
+## 2. [Différents liens](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Diff%C3%A9rents-liens "Liens") [R11,R16]
+## 3. [Rapport sécurité](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Rapport-Securit%C3%A9 "Rapport sécurité") [R14]
+## 4. [Technologies utilisées](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Technologies-utilis%C3%A9es "Technologies utilisées") [R3,R4]
