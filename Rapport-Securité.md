@@ -3,13 +3,18 @@
 
 ## Biens à protéger
 
-* Serveur
-* Application
-* Données
+* Le serveur
+* L'application
+* Les données des utilisateurs
 
 ## Vulnérabilités 
 
-  A compléter
+* Cross Site Scripting (XSS)
+* Authentification et gestion de session
+* Injection SQL
+* DDoS
+* Ménace de l'intégrité, disponibilité des données sur le serveur
+
 
 ## Contre-mesures implémentées
 
