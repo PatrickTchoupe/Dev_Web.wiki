@@ -30,18 +30,18 @@ Le site a dans un premier temps deux cibles principales mais cela peut s’éten
    
     *  Avoir accès à la liste de médecins disponibles sur le site web afin de pouvoir choisir celui qui me convient le mieux(Un patient n'a qu'un seul médecin)
         >Description de la user story : <br>
-           Dans L'espace réservé au patient, un onglet "Nos médecins" devra présenter une liste de tous les médecins disponibles sur le site. Le nom et et la spécialité du médecin devront aussi être présents. Le patient pourra alors entrer en contact UN médécin à l'aide d'un bouton "contacter", ce bouton se chargera d'envoyer automatiquement une "demande d'assistance" au médecin. La consultation ne peut commencer uniquement si le médecin a accepté la demande.<br /><br />
+           Dans L'espace réservé au patient, un onglet "Nos médecins" devra présenter une liste de tous les médecins disponibles sur le site. Le nom et et la spécialité du médecin devront aussi être présents. Le patient pourra alors entrer en contact UN médecin à l'aide d'un bouton "contacter", ce bouton se chargera d'envoyer automatiquement une "demande d'assistance" au médecin. La consultation ne peut commencer uniquement si le médecin a accepté la demande.<br /><br />
        > Description Technique : <br>
-            Il faudra aller chercher le nom et spécialité de tous les médécins se trouvant dans le base de données.<br>
-            Ensuite il suffit juste de créer un composant permettant d'afficher le profil d'un médecin.Des templates html comme "contactez moi" sont disponible sur w3school bootstrap. Une fois le composant avec la vue construite, il suffit de parcourir le tableau contenant la réponse de notre requete et insérer à chaque itération les informations de ce medecin dans la carte.<br>
-            A chaque iteration de notre boucle, on ajoute le composant(carte contenant le lien vers l'image,nom et prenom de chaque medecin) dans un tableau<br>
+            Il faudra aller chercher le nom et spécialité de tous les médecins se trouvant dans le base de données.<br>
+            Ensuite il suffit juste de créer un composant permettant d'afficher le profil d'un médecin.Des Templates html comme "contactez moi" sont disponible sur w3school bootstrap. Une fois le composant avec la vue construite, il suffit de parcourir le tableau contenant la réponse de notre requête et insérer à chaque itération les informations de ce medecin dans la carte.<br>
+            A chaque itération de notre boucle, on ajoute le composant(carte contenant le lien vers l'image,nom et prénom de chaque médecin) dans un tableau<br>
             Il nous suffit donc de rendre ce tableau pour afficher la liste de tous les médecins disponibles sur le site<br>
             On peut se servir de React-router  pour lier l'onglet "Nos médecins" de la navBar au composant qui contient la liste des médecins<br>
-            Si le patient clique sur contacter, une requete est envoyée au serveur qui va ajouter dans notre table consultation les identifiants du Patient et du Medecin  en question avec comme valeur de la colonne status "attent"<br>
+            Si le patient clique sur contacter, une requête est envoyée au serveur qui va ajouter dans notre table consultation les identifiants du Patient et du Médecin  en question avec comme valeur de la colonne status "attent"<br>
             un message "success" est rendu par le serveur et le message "Demande d'assistance envoyé" est renvoyé comme confirmation du côté patient.
 
         >Critère de validation : <br>
-            Cette user storie sera considérée comme terminée une fois que le message "demande d'assistance envoyée " est rendu au patient.Ce message est renvoye uniquement si la requete permettant de contacter le medecin a abouti.
+            Cette user storie sera considérée comme terminée une fois que le message "demande d'assistance envoyée " est rendu au patient.Ce message est renvoyé uniquement si la requête permettant de contacter le médecin a abouti.
     * Entrer en discussion avec mon médecin courant (Discussion écrite exclusivement) afin de lui faire part de mon état de santé.
     * Avoir accès à mes informations personnelles afin de les mettre à jour si besoin.
     * Créer un compte afin d'avoir accès aux différentes fonctionnalités du site.
@@ -51,20 +51,20 @@ Le site a dans un premier temps deux cibles principales mais cela peut s’éten
 
 
 
-1. Utilisateur : Medecin <br>
+1. Utilisateur : Médecin <br>
     En tant que médecin je dois pouvoir :
       
       * Avoir accès à la liste des patients souhaitant entrer en contact avec moi afin d'initier la discussion.
         >Description de la user story : <br> 
-            Procedure (technique) similaire a celle pour récupérer la liste des medecins.
+            Procédure (technique) similaire a celle pour récupérer la liste des médecins.
             Ici l'onglet concerné est l"onglet "Patients en attente", la table a interrogé est la table consultation et chaque médecin récupère le patient associé a son identifiant<br>
             Les boutons présents sur la carte sont "Accepter"  et "Refuser".<br>
-            Si le médecin accepte,  une requete est envoyée au serveur pour changer la valeur de status dans la base de données, celle ci passera à "ok".<br>
+            Si le médecin accepte,  une requête est envoyée au serveur pour changer la valeur de status dans la base de données, celle ci passera à "ok".<br>
             Le patient ne se trouve alors plus dans l'onglet "Patients en attente" mais dans "Mes Patients". 
-            Si le médecin refuse, la réquette changera le status en "refuse" et le medecin ne verra plus ce patient dans l'onglet "Patients en attente"
+            Si le médecin refuse, la requête changera le status en "refuse" et le médecin ne verra plus ce patient dans l'onglet "Patients en attente"
 
         >Critère de validation : <br>
-            Cette user story est termine une fois la valeur de la colone status est changée en "ok" ou "refuse"
+            Cette user story est termine une fois la valeur de la colonne status est changée en "ok" ou "refuse"
       * Avoir accès aux données de mes patients afin de savoir quel traitement lui conseiller et éventuellement,faire des recommandations auprès d'autres médecins lors des discussions.      
       * Avoir accès à mes données personnelles afin de les mettre à jour si besoin.
       * Créer un compte afin d'avoir accès aux différentes fonctionnalités du site.
