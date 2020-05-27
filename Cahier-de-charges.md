@@ -71,6 +71,7 @@ si le médecin refuse, la réquette changera le status en "refuse" et le medecin
 
 
         >Critère de validation : <br>
+Cette user story est termine une fois la valeur de la colone status est changer en "ok"
       * Avoir accès aux données de mes patients afin de savoir quel traitement lui conseiller et éventuellement,faire des recommandations auprès d'autres médecins lors des discussions. 
         >Description de la user story : <br>
 
