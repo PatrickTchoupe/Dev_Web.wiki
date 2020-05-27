@@ -1,3 +1,14 @@
+
+# Points d'ameloration<br>
+### Performance<br>
+utiliser expire header  pour les mettre les images constament utilisé par les pages dans la memoire cache du navigateur.<br>
+ceci reduit le nombre de requette a effectuer et augmenter la performance
+<br>
+###User stories
+<br> ajouter un system de notification qui pourra envoyer des notifications aux patients ou au medecins.<br>
+ajouter un rappel pour le rappeler le medecin d'un rendez vous eventuel<br>  
+Discussion en audio et video conference<br>
+
 ## Tresor Tekadam
 * Réalisations :
   * Création de l'api
