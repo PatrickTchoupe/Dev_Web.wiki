@@ -6,7 +6,8 @@ Principale réference
 
 ### Tutoriels 
 * [Udemy](https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12386708?start=1#overview)
-* Youtube
+* [formation reactjs] https://www.youtube.com/watch?v=DLX62G4lc44&t=5258s
+* [formation flask] https://www.youtube.com/watch?v=Z1RJmh_OqeA&t=787s
 1. https://www.youtube.com/watch?v=no82oluCZag&t=3901s
 2. https://www.youtube.com/watch?v=GxSNmXOMlZg
 3. https://www.youtube.com/watch?v=qEfduVAQ8FQ&t=742s
