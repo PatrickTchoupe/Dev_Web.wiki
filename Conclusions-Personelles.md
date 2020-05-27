@@ -5,7 +5,7 @@
   * Gestion de l’authentification (avec l'aide de joachim sanglier)
   * Implémenter les user-Stories
   * Tests unitaires
-  * Déployer le site
+  * Déployer le site(avec l'aide de patrick Tchoupe)
 
 
 * Conclusion personnelle :
