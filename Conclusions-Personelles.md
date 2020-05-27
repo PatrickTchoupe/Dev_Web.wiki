@@ -42,5 +42,5 @@ Discussion en audio et vidéo conférence au sein de l'application.<br>
   * Gestion des espaces personnels
   * Gestion de l'api
 * Conclusion personnelle :
-     <p>_Ce projet nous a permis de remettre en pratique notre expérience avec la programmation web en utilisant des langages que nous avions déjà acquis tout découvrant de nouvelles technologies telles que python, React, etc. Même si toute les fonctionnalités espérées ne sont pas là, ce projet aura été une bonne expérience qui nous servira dans nos futurs projets 
+      <p>_Ce projet nous a permis de remettre en pratique notre expérience avec la programmation web en utilisant des langages que nous avions déjà acquis tout découvrant de nouvelles technologies telles que python, React, etc. Même si toute les fonctionnalités espérées ne sont pas là, ce projet aura été une bonne expérience qui nous servira dans nos futurs projets_
 </p>
