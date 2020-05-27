@@ -21,7 +21,7 @@
 1. Sécurité de l’infrastructure
     > * Communication en HTTPS entre le serveur et le client
     > * Mise en place des services nécessaires au sein du serveur
-1. Sécurisaté de l'application
+2. Sécurisaté de l'application
     * Cross Site Scripting (XSS) :
         > Le Framework que nous utilisons pour notre projet (React JS ) s’occupe déjà d'échapper  tout code JSX qui n’est pas explicitement écrit dans le code de notre application.
     * Authentification des utilisateurs :
@@ -31,4 +31,5 @@
     * Injection SQL :
         > Utilisation des requêtes SQL paramétrées (requêtes à trous envoyées au serveur SQL, serveur à qui l'on envoie par la suite les paramètres qui boucheront les trous), ainsi c'est le SGBD qui se charge d'échapper les caractères de trop selon le type des paramètres.
 
-1. Sécurité des données
+3. Sécurité des données :<br>
+         Comme sécurité au niveau de la Base de donnée, nous avons modifier notre flask de manière a limiter le risque d'injection sql. Nous utilisons aussi  https://www.freemysqlhosting.net/ pour héberger notre BD et une grande partie de la sécurité est assurer par ce service 
