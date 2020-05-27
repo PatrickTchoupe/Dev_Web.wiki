@@ -11,7 +11,7 @@ Principale réference
 1. https://www.youtube.com/watch?v=no82oluCZag&t=3901s
 2. https://www.youtube.com/watch?v=GxSNmXOMlZg
 3. https://www.youtube.com/watch?v=qEfduVAQ8FQ&t=742s
-4. quelque template ont ete recupere ici :https://www.w3schools.com/bootstrap/bootstrap_templates.asp 
+4. Quelques template ont été recuperés ici : https://www.w3schools.com/bootstrap/bootstrap_templates.asp 
 5. Tuto React Routeur: https://reacttraining.com/react-router/web/guides/quick-start
 6. flask sur heroku:https://www.youtube.com/watch?v=sqJSdJbOOU0
 
