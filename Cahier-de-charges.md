@@ -30,23 +30,19 @@ Le site a dans un premier temps deux cibles principales mais cela peut s’éten
    
     *  Avoir accès à la liste de médecins disponibles sur le site web afin de pouvoir choisir celui qui me convient le mieux(Un patient n'a qu'un seul médecin)
         >Description de la user story : <br>
-           Dans L'espace réservé au patient, il dois avoir un onglet sur la navbar "Nos médecins".Cette onglet devra rendre une liste de tout les médecins disponible sur le site.Le nom et et la spécialité du médecin devra aussi est présent. Le patient pourra alors contacter le médecin a l'aide d'un bouton "contacter" qui ce chargera d'envoyer automatiquement une "demande d'assistance" au médecin.un Message dois donc être renvoyer au patient si la demande a bien été envoyé.La consultation ne peut commencer uniquement si le médecin a accepter la demande.<br /><br />
-       >Description Technique. : <br/>
- 
-       Il faudra aller chercher le nom et spécialité de tout les médecins ce trouvant dans le base de donne
-Ensuite il suffit juste de créer un composant permettant d'afficher le profil d'un médecin.Des templates html "contacter moi" sont disponible sur w3school bootstrap. Une fois le composant avec la vue construite il suffit de parcourir le tableau contenant la réponse de notre requette et inserer a chaque itéraction les informations de ce medecin dans la carte.<br>
-A chaque iteraction de notre boucle on ajoute le composant(carte contenat le lien vers l'image,nom et prenom de chaque medecin) dans un tableau<br>
-Il nous suffit donc de rendre ce tableau pour afficher la liste de tous les médecin<br>
-On peut ce servir de react routeur  pour lier l'onglet Nos médecins de la navBar au composant qui contient la liste des médecins<br>
-Si me patient clique sur contacter il requette est envoyer au serveur qui va ajouter dans une table consulation le id du patient et du medecin  en question avec comme valeur de la colon status "attent"<br>
-un message "success" est rendus par le serveur et le message "Demande d'assistance nevoyé" est renvoyé comme confirmation au patient
+           Dans L'espace réservé au patient, un onglet "Nos médecins" devra présenter une liste de tous les médecins disponibles sur le site. Le nom et et la spécialité du médecin devront aussi être présents. Le patient pourra alors entrer en contact UN médécin à l'aide d'un bouton "contacter", ce bouton se chargera d'envoyer automatiquement une "demande d'assistance" au médecin. La consultation ne peut commencer uniquement si le médecin a accepté la demande.<br /><br />
+       > Description Technique : <br>
+            Il faudra aller chercher le nom et spécialité de tous les médécins se trouvant dans le base de données.<br>
+            Ensuite il suffit juste de créer un composant permettant d'afficher le profil d'un médecin.Des templates html comme "contactez moi" sont disponible sur w3school bootstrap. Une fois le composant avec la vue construite, il suffit de parcourir le tableau contenant la réponse de notre requete et insérer à chaque itération les informations de ce medecin dans la carte.<br>
+            A chaque iteration de notre boucle, on ajoute le composant(carte contenant le lien vers l'image,nom et prenom de chaque medecin) dans un tableau<br>
+            Il nous suffit donc de rendre ce tableau pour afficher la liste de tous les médecins disponibles sur le site<br>
+            On peut se servir de React-router  pour lier l'onglet "Nos médecins" de la navBar au composant qui contient la liste des médecins<br>
+            Si le patient clique sur contacter, une requete est envoyée au serveur qui va ajouter dans notre table consultation les identifiants du Patient et du Medecin  en question avec comme valeur de la colonne status "attent"<br>
+            un message "success" est rendu par le serveur et le message "Demande d'assistance envoyé" est renvoyé comme confirmation du côté patient.
 
         >Critère de validation : <br>
-C'ette user storie est termine une fois le message "demande envoye" est rendus au patient.Ce message est renvoye uniquement si la requette permettant de contacter le medecin a bie ete envoyé 
+            Cette user storie sera considérée comme terminée une fois que le message "demande d'assistance envoyée " est rendu au patient.Ce message est renvoye uniquement si la requete permettant de contacter le medecin a abouti.
     * Entrer en discussion avec mon médecin courant (Discussion écrite exclusivement) afin de lui faire part de mon état de santé.
-        >Description de la user story : <br>
-
-        >Critère de validation : <br>
     * Avoir accès à mes informations personnelles afin de les mettre à jour si besoin.
     * Créer un compte afin d'avoir accès aux différentes fonctionnalités du site.
     * Me connecter à mon compte à l'aide de mes identifiants.
@@ -60,22 +56,16 @@ C'ette user storie est termine une fois le message "demande envoye" est rendus a
       
       * Avoir accès à la liste des patients souhaitant entrer en contact avec moi afin d'initier la discussion.
         >Description de la user story : <br> 
-Procedure(technique) similaire a celle pour récupérer la liste des patients
-Ici l'onglet concerne est l"onglet "médecin en attente" la table a interroger est la table consultation et chaque médecin récupère le patient associer a son id<br>
-Les buttons présent sur la carte sont (accepter  et refuser)<br>
-si le médecin accepte,  une requette est envoye au serveur pour changer la valeur de status dans la base de donnée est changer en "ok"<br>
-le patient ne se trouve alors plus dans l'ongle "patient en attente"
-Le médecin pourra donc retrouver son patient dans l'onglet "Mon médecin" 
-si le médecin refuse, la réquette changera le status en "refuse" et le medecin ne verra plus ce patient dans l'onglet "patient en attente"
-
-
+            Procedure (technique) similaire a celle pour récupérer la liste des medecins.
+            Ici l'onglet concerné est l"onglet "Patients en attente", la table a interrogé est la table consultation et chaque médecin récupère le patient associé a son identifiant<br>
+            Les boutons présents sur la carte sont "Accepter"  et "Refuser".<br>
+            Si le médecin accepte,  une requete est envoyée au serveur pour changer la valeur de status dans la base de données, celle ci passera à "ok".<br>
+            Le patient ne se trouve alors plus dans l'onglet "Patients en attente" mais dans "Mes Patients". 
+            Si le médecin refuse, la réquette changera le status en "refuse" et le medecin ne verra plus ce patient dans l'onglet "Patients en attente"
 
         >Critère de validation : <br>
-Cette user story est termine une fois la valeur de la colone status est changer en "ok"
-      * Avoir accès aux données de mes patients afin de savoir quel traitement lui conseiller et éventuellement,faire des recommandations auprès d'autres médecins lors des discussions. 
-        >Description de la user story : <br>
-
-        >Critère de validation : <br>     
+            Cette user story est termine une fois la valeur de la colone status est changée en "ok" ou "refuse"
+      * Avoir accès aux données de mes patients afin de savoir quel traitement lui conseiller et éventuellement,faire des recommandations auprès d'autres médecins lors des discussions.      
       * Avoir accès à mes données personnelles afin de les mettre à jour si besoin.
       * Créer un compte afin d'avoir accès aux différentes fonctionnalités du site.
       * Avoir un agenda personnel afin de planifier des rendez-vous avec mes patients
@@ -90,7 +80,7 @@ Cette user story est termine une fois la valeur de la colone status est changer 
 ### Contraintes du projet
 
 1. Contraintes en terme de délai<br>
-_A partir de la livraison du cahier de charges,nous disposons de 60 jours pour déployer l’application. Ce délai est plutôt limite compte tenu du fait que nous avons d’autres projets en cours._
+        _A partir de la livraison du cahier de charges,nous disposons de 60 jours pour déployer l’application. Ce délai est plutôt limite compte tenu du fait que nous avons d’autres projets en cours._
 1. Contrainte technique
       * Technologies à utiliser : Nous travaillerons avec React js en front-end et Flask en back-end et pour la Base de données nous utiliserons MySQL.
       * Le site doit être compatible avec l'ensemble des navigateurs standards : Google Chrome,Androïde, Mozilla Firefox, Internet Explorer, Safari & Opéra.
