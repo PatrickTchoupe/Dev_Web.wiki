@@ -27,6 +27,7 @@ L'application est disponible [ici](https://takecare-47421.web.app/)
     > npm install react-router<br>
     > npm install @syncfusion/ej2-react-schedule --save<br>
     > npm install react-icons<br>
+    > npm install local-storage<br>
 
     
     Ensuite vous pouvez faire **npm start** et vous rendre sur http:localhost:3000
