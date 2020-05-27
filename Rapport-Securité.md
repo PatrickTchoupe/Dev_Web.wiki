@@ -32,4 +32,4 @@
         > Utilisation des requêtes SQL paramétrées (requêtes à trous envoyées au serveur SQL, serveur à qui l'on envoie par la suite les paramètres qui boucheront les trous), ainsi c'est le SGBD qui se charge d'échapper les caractères de trop selon le type des paramètres.
 
 3. Sécurité des données :<br>
-         Comme sécurité au niveau de la Base de donnée, nous avons modifier notre flask de manière a limiter le risque d'injection sql. Nous utilisons aussi  https://www.freemysqlhosting.net/ pour héberger notre BD et une grande partie de la sécurité est assurer par ce service 
+         Comme sécurité au niveau de la Base de donnée, nous avons modifié notre backend flask de manière à assurer un accès sécurisé à la base de données. Nous utilisons aussi  https://www.freemysqlhosting.net/ pour héberger notre base de données et une grande partie de la sécurité est assuré par ce service.
