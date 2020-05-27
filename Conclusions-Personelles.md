@@ -1,13 +1,13 @@
 
-# Points d'ameloration<br>
-### Performance<br>
-utiliser expire header  pour les mettre les images constament utilisé par les pages dans la memoire cache du navigateur.<br>
-ceci reduit le nombre de requette a effectuer et augmenter la performance
+# Points d'améliorations
+## 1. Performance
+Utiliser expire header  pour mettre les images constamment utilisé par les pages dans la mémoire cache du navigateur.<br>
+Cela réduira considérablement le nombre de requêtes à effectuer et augmente la performance(vitesse) de l'application.
 <br>
-###User stories
-<br> ajouter un system de notification qui pourra envoyer des notifications aux patients ou au medecins.<br>
-ajouter un rappel pour le rappeler le medecin d'un rendez vous eventuel<br>  
-Discussion en audio et video conference<br>
+## 2. User stories
+Ajouter un système de notifications qui pourra envoyer des notifications aux patients ou aux médecins.<br>
+Ajouter un rappel pour notifier au médecin, un rendez vous.<br> Rendre l'agenda fonctionnel.<br>
+Discussion en audio et vidéo conférence au sein de l'application.<br>
 
 ## Tresor Tekadam
 * Réalisations :
