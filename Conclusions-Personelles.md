@@ -2,10 +2,10 @@
 * Réalisations :
   * Création de l'api
   * Création des espaces personnels
-  * Gestion de l’authentification (avec l'aide de joachim sanglier)
+  * Gestion de l’authentification (avec l'aide de Joachim Sanglier)
   * Implémenter les user-Stories
   * Tests unitaires
-  * Déployer le site(avec l'aide de patrick Tchoupe)
+  * Déployer le site(avec l'aide de Patrick Tchoupe)
 
 
 * Conclusion personnelle :
@@ -17,11 +17,13 @@
 ## Patrick Tchoupe 
 * Réalisations : 
   * Définition de la structure de la base de données
-  * Design de l'application
-  * Page d'acceuil de l'application
+  * Design et CSS de l'application
+  * Page d’accueil de l'application
+  * Contribution au déploiement de l'application
+  * Rédaction des différents rapports
 
 * Conclusion personnelle : 
-      <p> _Ce projet a été pour moi une mise en pratique des différentes connaissances acquises en première année(HTML,JavaScript,CSS). Il m'a aussi permis de découvrir les différents langages choisis pour la réalisation de ce projet, à savoir ReactJS et Python. Bien que nous n'ayons pas réussi à implementer toutes les fonctionnalités fixées dès le départ, je suis tout de même fier d'avoir participé à la réalisation de cette application Web qui est bien évidemment, la première d'une longue série_</P>
+      <p> _Ce projet a été pour moi une mise en pratique des différentes connaissances acquises en première année(HTML,JavaScript,CSS). Il m'a aussi permis de découvrir les différents langages choisis pour la réalisation de ce projet, à savoir ReactJS et Python. Bien que nous n'ayons pas réussi à implémenter toutes les fonctionnalités fixées dès le départ, je suis tout de même fier d'avoir participé à la réalisation de cette application Web qui est bien évidemment, la première d'une longue série_</P>
 
 ## Joachim Sanglier
 * Réalisations : 
