@@ -1,6 +1,7 @@
 # Welcome to the Dev_Web Groupe 23 WIKI
 ### To do
  * Rajouter la page de documentation de l'API
+ * Rajouter le R5 
 ### Application available [here](https://takecare-47421.web.app/)
 ## 1. [Manuel d'installation](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Manuel-d'installation) [R10]
 ## 2. [Cahier de charges](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Cahier-de-charges "Cahier de charges") [R1,R2]
