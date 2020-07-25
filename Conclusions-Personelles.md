@@ -1,4 +1,6 @@
-
+### To do 
+ * Rajouter le fonctionnement du groupe(réunion,checking etc...)
+ * Clockify et trello, faire un résumé de l'importance de leur utilisation.
 # Points d'améliorations
 ## 1. Performance
 Utiliser expire header  pour mettre les images constamment utilisé par les pages dans la mémoire cache du navigateur.<br>
