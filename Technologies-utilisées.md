@@ -1,3 +1,7 @@
+### To do
+* parfaire la justification du back end
+* Rajouter un R7
+
 # Technologies utilisées
 
 Chaque membre du groupe a assisté à différents Workshop afin de décider quels seront les meilleurs choix technologiques pour mener à bien ce projet.<br>
