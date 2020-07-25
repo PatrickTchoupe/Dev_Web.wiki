@@ -5,7 +5,7 @@
 ### Application available [here](https://takecare-47421.web.app/)
 ## 1. [Manuel d'installation](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Manuel-d'installation) [R10]
 ## 2. [Cahier de charges](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Cahier-de-charges "Cahier de charges") [R1,R2]
-## 3. [Technologies utilisées](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Technologies-utilis%C3%A9es "Technologies utilisées") [R3,R4]
+## 3. [Technologies utilisées](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Technologies-utilis%C3%A9es "Technologies utilisées") [R3,R4,R7]
 ## 4. [Diagramme BDD](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Diagramme-de-base-de-donn%C3%A9es "Diagramme") [R8]
 ## 5. [Différents liens](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Diff%C3%A9rents-liens "Liens") [R11,R16]
 ## 6. [Test](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Pr%C3%A9sentation-des-Tests) [R13]
