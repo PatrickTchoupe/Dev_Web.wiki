@@ -12,4 +12,5 @@
 ### 7. [Différents liens](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Diff%C3%A9rents-liens "Liens") [R11,R16]
 ### 8. [Test](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Pr%C3%A9sentation-des-Tests) [R13]
 ### 9. [Rapport sécurité](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Rapport-Securit%C3%A9 "Rapport sécurité") [R14]
-### 10. [Conclusions personelles ](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Conclusions-Personelles "Conclusion") [R18,R19]
+### 10. [Fonctionnement du groupe](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Fonctionnement-du-groupe) [R18]
+### 10. [Conclusions personelles ](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Conclusions-Personelles "Conclusion") [R19]
