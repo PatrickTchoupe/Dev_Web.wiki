@@ -1,7 +1,7 @@
 # Welcome to the Dev_Web Groupe 23 WIKI
 ### To do
- * Rajouter la page de documentation de l'API
- * Rajouter le R5 
+ * Rajouter la page de documentation de l'API(déjà créée, veuillez completer)
+ * Rajouter le R5 (déjà fait,completez aussi)
 ### Application available [here](https://takecare-47421.web.app/)
 ### 1. [Cahier de charges](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Cahier-de-charges "Cahier de charges") [R1,R2]
 ### 2. [Technologies utilisées](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Technologies-utilis%C3%A9es "Technologies utilisées") [R3,R4,R7]
