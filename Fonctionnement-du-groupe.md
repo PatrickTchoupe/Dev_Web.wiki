@@ -2,8 +2,7 @@
 
 Les différents moyens que nous avons utilisé lors de ce projet sont : 
 * Facebook Messenger : principalement pour les communications écrites.
-* Discord et Teams : pour les appels vidéo et briefing d'avant coaching.
-* Github : Pour les commits de nos différentes portions de code.
+* Discord et Teams : pour les appels vidéo,démo et briefing d'avant coaching.
 
 
 ### Repartition des taches 
