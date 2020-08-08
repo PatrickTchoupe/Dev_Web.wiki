@@ -7,7 +7,7 @@ Les différents moyens que nous avons utilisé lors de ce projet sont :
 
 ### Repartition des taches 
 
-Après avoir défini clairement les différentes fonctionnalités de notre application, nous avons énuméré les différentes taches à réaliser au sein de notre Trello(insérer lien Trello).
+Après avoir défini clairement les différentes fonctionnalités de notre application, nous avons énuméré les différentes taches à réaliser au sein de notre [Trello](https://trello.com/b/S2b9PZbY/developpement-web).
 
 Dès lors, chaque membre était chargé d'effectuer un ensemble de taches précises.
 
