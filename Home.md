@@ -3,7 +3,7 @@
  * Rajouter la page de documentation de l'API(déjà créée, veuillez completer)
  * Rajouter le R5 (déjà fait,completez aussi)
  * justificatif du choix du backend
- * detailler une user story en plus
+ * detailler une user story en plus(termine verfier l'orthographe)
  * test automatique de l'api a l'aide de postman
 
 ### Application available [here](https://takecare-47421.web.app/)
