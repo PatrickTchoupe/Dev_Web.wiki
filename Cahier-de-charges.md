@@ -64,7 +64,7 @@ Le site a dans un premier temps deux cibles principales mais cela peut s’éten
             Si le médecin refuse, la requête changera le status en "refuse" et le médecin ne verra plus ce patient dans l'onglet "Patients en attente"
 
         >Critère de validation : <br>
-            Cette user story est termine une fois la valeur de la colonne status est changée en "ok" ou "refuse"
+            Cette user story est terminée une fois la valeur de la colonne status est changée en "ok" ou "refuse"
       * Avoir accès aux données de mes patients afin de savoir quel traitement lui conseiller et éventuellement,faire des recommandations auprès d'autres médecins lors des discussions.      
       * Avoir accès à mes données personnelles afin de les mettre à jour si besoin.
       * Créer un compte afin d'avoir accès aux différentes fonctionnalités du site.
@@ -75,11 +75,11 @@ Le site a dans un premier temps deux cibles principales mais cela peut s’éten
     En tant que administrateur du site je dois pouvoir:
       *  Avoir la liste des médecins souhaitant s'inscrire sur l'application afin de vérifier leur informations.
       >Description de la user story : <br>
-Dans l'onglet admin il devrais avoir un onglet "En attente" contenant la liste de tous le médecin qui souhaite s’inscrire sur le site.l'admin devra aussi la possibilité de consulter les documents fournis par ces médecins afin de pourvoir accepter ou refuser l'accès au site a celui ci.<br><br>
-     >description technique : <br>
-Il faudra aller chercher dans la table attente de notre BDD la liste des médecins qui souhaite s'inscrire sur le site et afficher cette liste(on peux utiliser le même composant utilise pour afficher la liste des patient ou médecin).a chaque médecin sera associe des bouton permettant de visualiser les pièces fournis par ceux ci et un bouton "accepter" et "refuser" pour donner ou refuser l'accès au site.<br><br>
-   >Critère de validation : <br>  
-Cette user story sera considéré comme termine une fois que le médecin aura accès au site et ne sera plus présent dans la liste des médecins dans ce cas un message est envoyer manuellement par l'admin a celui ci pour confirmer son adresse.
+            Dans l'onglet admin il devrait avoir un onglet "En attente" contenant la liste de tous le médecins qui souhaitent s’inscrire sur le site. L'admin aura  la possibilité de consulter les documents fournis par ces médecins afin de pourvoir accepter ou refuser l'accès au site a celui ci.<br><br>
+     > Description technique : <br>
+            Il faudra aller chercher dans la table attente de notre BDD la liste des médecins qui souhaite s'inscrire sur le site et afficher cette liste(on peut réutiliser le même composant utilisé pour l'affichage de la liste des patient ou médecin). A chaque médecin sera associé des boutons permettant de visualiser les pièces fournies par ceux ci et un bouton "Accepter" et "Refuser" pour donner ou refuser l'accès au site.<br><br>
+   >Critère de validation : <br> 
+        Cette user story sera considérée comme terminée une fois que le médecin aura accès au site et ne sera plus présent dans la liste des médecins dans ce cas un message est envoyer manuellement par l'admin a celui ci pour confirmer son adresse.
 
 
 
