@@ -20,8 +20,12 @@ A la fin de ceux ci,les choix technologiques se sont portés vers :
 
 2. PYTHON (FLASK) : Backend
     >Nous l'avons choisi comme technologie back-end pour des raisons telles que :
-    * Facilité d'apprentissage compare a Django ,node js ou meme PHP par example.
-    * flask est plus flexible que django avec une large gamme extension pour nos services
+    * Flask est flexible et simple.
+    * Flask convient idéalement pour un premier contact avec le langage Python.
+    * Flask est un bon choix pour des applications web simples.
+    * Flask permet de démarrer le développement d'une application web sur une base solide (grâce à ses extensions) et offre au développeur la totale maîtrise de son code.
+    * Le deploiement des applications Flask est rapide.
+
     
 1. MySQL : Base de données
     >Le principal critère de sélection de MySQL comme base de données pour notre projet est la familiarité que nous avons avec celui-ci. Mais, nous avons aussi d'autres critères de sélection tels que sa facilité d'utilisation,sa rapidité compte tenu de la taille de notre application, sa  gratuité et surtout sa sécurité.
