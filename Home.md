@@ -1,7 +1,6 @@
 # Welcome to the Dev_Web Groupe 23 WIKI
 ### To do
  * Rajouter la page de documentation de l'API(déjà créée, veuillez completer)
- * Rajouter le R5 (déjà fait,completez aussi)
  * test automatique de l'api a l'aide de postman
 
 ### Application available [here](https://take-care-85550.herokuapp.com/)
