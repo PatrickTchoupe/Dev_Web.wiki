@@ -19,7 +19,7 @@ Gunicorn va jouer le rôle de serveur pour flask et eventlet va servir socketio.
 
 ## 2. Deployer le serveur Flask
 
-Ceci a été accomplie a l'aide de [Heroku](https://devcenter.heroku.com/articles/heroku-cli).<br>
+Ceci a été accomplie à l'aide de [Heroku](https://devcenter.heroku.com/articles/heroku-cli).<br>
 
 * Rendez vous sur le site et créer une nouvelle application.
 * Depuis le terminal rendez vous dans votre dossier src(celui de votre serveur flask) et tapez la commande _**heroku login**_(ceci permet de ce connecter a heroku)
