@@ -1,1 +1,1 @@
-A completer
+La documentation de l'API de notre application se trouve [ici](https://app.swaggerhub.com/apis-docs/takecare/TakeCare-85550/1.0.0#/).
