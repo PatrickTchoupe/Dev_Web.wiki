@@ -1,7 +1,4 @@
 # Welcome to the Dev_Web Groupe 23 WIKI
-### To do
- * Rajouter la page de documentation de l'API(déjà créée, veuillez completer)
- * test automatique de l'api a l'aide de postman
 
 ### Application available [here](https://take-care-85550.herokuapp.com/)
 ### 1. [Cahier de charges](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Cahier-de-charges "Cahier de charges") [R1,R2]
