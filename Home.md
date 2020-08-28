@@ -9,7 +9,7 @@
 ### 6. [Documentation de l'API REST](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Documentation-de-l'API) [R9]
 ### 7. [Manuel d'installation](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Manuel-d'installation) [R10]
 ### 8. [Différents liens](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Diff%C3%A9rents-liens "Liens") [R11,R16]
-### 9. Document de coaching [R12]
+### 9. Document de coaching [R12](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Document-de-coaching)
 ### 10. [Test](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Pr%C3%A9sentation-des-Tests) [R13]
 ### 11. [Rapport sécurité](https://github.com/PATRICKTCHOUPE2TL1/Dev_Web/wiki/Rapport-Securit%C3%A9 "Rapport sécurité") [R14]
 ### 12. Aspects de mises en valeurs [R15]
