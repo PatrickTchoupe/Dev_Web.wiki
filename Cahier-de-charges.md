@@ -68,7 +68,7 @@ Le site a dans un premier temps deux cibles principales mais cela peut s’éten
       * Avoir accès aux données de mes patients afin de savoir quel traitement lui conseiller et éventuellement,faire des recommandations auprès d'autres médecins lors des discussions.      
       * Avoir accès à mes données personnelles afin de les mettre à jour si besoin.
       * Créer un compte afin d'avoir accès aux différentes fonctionnalités du site.
-      * Avoir un agenda personnel afin de planifier des rendez-vous avec mes patients
+   
 
 1. Utilisateur: Administrateur
 
